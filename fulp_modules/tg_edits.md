@@ -1,6 +1,6 @@
 ## List of all TG edits:
 
-- _maps/_basemap.dm > Adds our maps to the inclusion list
+- \_maps/\_basemap.dm > Adds our maps to the inclusion list
 
 - README.md > Replaces it with our own readme
 
@@ -12,9 +12,14 @@
 
 ## All Fulp files not contained within /fulp_modules/
 
-- code/__DEFINES/fulp_defines > Contains all of our defines
+- code/\_\_DEFINES/fulp_defines > Contains all of our defines
 
 #### Maps & Shuttles
-- _maps/map_files/Vampire/bomby_oakland.dmm
-- _maps/map_files/Vampire/oakland_umbra.dmm
-- _maps/bomby_oakland.json
+
+- \_maps/map_files/Vampire/bomby_oakland.dmm
+- \_maps/map_files/Vampire/oakland_umbra.dmm
+- \_maps/bomby_oakland.json
+
+#### Tooling
+
+- tools/build/build_flags.jsonc
