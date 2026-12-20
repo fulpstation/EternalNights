@@ -44,6 +44,8 @@
 					"label": "Minimal Runtime Station. Only works with minimal CentCom.",
 					"requires": ["MINIMAL_CENTCOM", "SKIP_LAVALAND", "SKIP_SPACE_LEVELS"],
 				},
+				// ETERNAL NIGHTS ADDITIONS
+				{ "value": "bomby_oakland", "label": "Oakland" },
 			],
 		},
 		{

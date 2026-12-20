@@ -20,6 +20,11 @@
 - tgui/packages/fulpui-patches > Adds all Fulp TGUI files
 
 #### Maps & Shuttles
-- _maps/map_files/Vampire/bomby_oakland.dmm
-- _maps/map_files/Vampire/oakland_umbra.dmm
-- _maps/bomby_oakland.json
+
+- \_maps/map_files/Vampire/bomby_oakland.dmm
+- \_maps/map_files/Vampire/oakland_umbra.dmm
+- \_maps/bomby_oakland.json
+
+#### Tooling
+
+- tools/build/build_flags.jsonc
