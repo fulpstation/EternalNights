@@ -8,6 +8,7 @@
 	var/additional_icon_locations = list(
 		"modular_darkpack/modules/",
 		"modular_darkpack/master_files/",
+		"fulp_modules/icons/", // Fulp edit - Icons
 	)
 	// DARKPACK EDIT CHANGE END
 
