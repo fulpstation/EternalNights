@@ -31,9 +31,9 @@ find modular_darkpack/ -name \*.dmi -exec cp --parents {} $1 \;
 # DARKPACK EDIT ADD END
 # Fulp edit - Get all fulp .dmi's
 mkdir -p \
-		$1/fulp_modules \
+		$1/fulp_modules/icons \
 
-find fulp_modules/ -name \*.dmi -exec cp --parents {} $1 \;
+find fulp_modules/icons/ -name \*.dmi -exec cp --parents {} $1 \;
 # Fulp edit END
 
 cp tgstation.dmb tgstation.rsc $1/
