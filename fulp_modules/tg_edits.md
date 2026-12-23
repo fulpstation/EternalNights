@@ -1,6 +1,9 @@
 ## List of all TG edits:
 
 - .github/workflows/compile_changelogs.yml > Same as autoChangelog.js
+- .github/workflows/run_integration_tests.yml > Adds fulp modules to CI
+
+- code/modules/unit_tests/icons_missing.dm > Adds fulp modules to load icons
 
 - _maps/_basemap.dm > Adds our maps to the inclusion list
 
@@ -9,6 +12,8 @@
 - tgui/packages/tgui/routes.tsx > Add custom routing so fulp-specific interfaces can be found and loaded
 
 - tgstation.dme > Adds our files to be included when compiling
+
+- tools/deploy.sh > Adds fulp icons to deploy.
 
 - tools/build/build.ts > Adds our folder to be read for changes when compiling.
 
