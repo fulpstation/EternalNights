@@ -29,6 +29,12 @@ mkdir -p \
 
 find modular_darkpack/ -name \*.dmi -exec cp --parents {} $1 \;
 # DARKPACK EDIT ADD END
+# Fulp edit - Get all fulp .dmi's
+mkdir -p \
+		$1/fulp_modules \
+
+find fulp_modules/ -name \*.dmi -exec cp --parents {} $1 \;
+# Fulp edit END
 
 cp tgstation.dmb tgstation.rsc $1/
 cp -r _maps/* $1/_maps/
