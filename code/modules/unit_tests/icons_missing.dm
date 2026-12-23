@@ -5,9 +5,10 @@
 	/// additional_icon_locations is for downstream modularity support for finding missing sprites in additonal DMI file locations.
 	/// Make sure these locations are also present in tools/deploy.sh
 	// DARKPACK EDIT CHANGE START
-	var/additional_icon_locations = list(
+	var/list/additional_icon_locations = list(
 		"modular_darkpack/modules/",
 		"modular_darkpack/master_files/",
+		"fulp_modules/icons/", // Fulp edit - Icons
 	)
 	// DARKPACK EDIT CHANGE END
 
