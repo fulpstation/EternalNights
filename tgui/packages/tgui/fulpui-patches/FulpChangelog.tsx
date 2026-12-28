@@ -218,7 +218,7 @@ export class FulpChangelogContent extends Component<any, ChangelogState> {
         </p>
         <p>
           {'Recent GitHub contributors can be found '}
-          <a href="https://github.com/fulpstation/FulpCity/pulse">here</a>.
+          <a href="https://github.com/fulpstation/EternalNights/pulse">here</a>.
         </p>
         <p>
           {
