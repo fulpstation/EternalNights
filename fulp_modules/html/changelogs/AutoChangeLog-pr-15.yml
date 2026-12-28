@@ -1,0 +1,4 @@
+author: "JohnFulpWillard"
+delete-after: True
+changes:
+  - admin: "Removed a bunch of useless TG verbs for clutter reasons. Glory to the stat panel?"
