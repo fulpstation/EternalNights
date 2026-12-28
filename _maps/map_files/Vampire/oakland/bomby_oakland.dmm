@@ -14446,6 +14446,10 @@
 /mob/living/carbon/human/npc/hobo,
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/caves)
+"dzM" = (
+/obj/structure/bedsheetbin,
+/turf/closed/wall/vampwall/painted,
+/area/vtm/westfield_mall/interior)
 "dzN" = (
 /obj/effect/turf_decal/bordur{
 	dir = 6
@@ -175512,7 +175516,7 @@ pLj
 jWS
 ras
 ras
-aMC
+dzM
 xmL
 aMC
 xmL
